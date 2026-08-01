@@ -243,6 +243,7 @@ class BatchNotesImporterDialog(QDialog):
         self.is_importing = False
         self.setWindowFlag(Qt.WindowType.WindowMaximizeButtonHint, True)
         self.setWindowFlag(Qt.WindowType.WindowMinimizeButtonHint, True)
+        self.setWindowState(Qt.WindowState.WindowMaximized)
 
         self.paste_mode_radio = QRadioButton("Paste Content")
         self.file_mode_radio = QRadioButton("Load Text File")
