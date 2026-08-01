@@ -203,6 +203,7 @@ class BatchContentBlockWidget(QGroupBox):
             "Images (*.png *.jpg *.jpeg *.gif *.webp *.bmp *.svg)",
         )
         if paths:
+            paths.sort()
             self.images_editor.setPlainText("\n".join(paths))
             self._update_images_count_label()
 
